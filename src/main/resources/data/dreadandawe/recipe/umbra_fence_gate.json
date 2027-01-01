@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "dreadandawe:umbra_planks"
+    },
+    "X": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "XIX",
+    "XIX"
+
+  ],
+  "result": {
+    "count": 3,
+    "id": "dreadandawe:umbra_fence_gate"
+  }
+}

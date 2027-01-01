@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.2,
+  "ingredient": {
+    "item": "dreadandawe:raw_alien_chop"
+  },
+  "result": {
+    "id": "dreadandawe:cooked_alien_chop"
+  }
+}

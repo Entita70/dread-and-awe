@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "dreadandawe:umbra_stems"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "dreadandawe:umbra_planks"
+  }
+}

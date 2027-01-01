@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "dreadandawe:lunar_deepstone"
+    }
+  },
+  "pattern": [
+    "  X",
+    " XX",
+    "XXX"
+
+  ],
+  "result": {
+    "count": 4,
+    "id": "dreadandawe:lunar_deepstone_stairs"
+  }
+}

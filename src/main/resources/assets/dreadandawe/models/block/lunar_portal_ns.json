@@ -1,0 +1,8 @@
+{
+  "parent": "dreadandawe:block/astral_portal_ns",
+  "textures": {
+    "portal": "dreadandawe:block/lunar_portal",
+    "particle": "dreadandawe:block/lunar_portal"
+
+  }
+}

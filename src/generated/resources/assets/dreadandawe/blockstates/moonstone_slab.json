@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dreadandawe:block/moonstone_slab"
+    },
+    "type=double": {
+      "model": "dreadandawe:block/moonstone"
+    },
+    "type=top": {
+      "model": "dreadandawe:block/moonstone_slab_top"
+    }
+  }
+}

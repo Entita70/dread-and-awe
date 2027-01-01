@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "dreadandawe:block/lunar_deepstone",
+    "side": "dreadandawe:block/lunar_deepstone",
+    "top": "dreadandawe:block/lunar_deepstone"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreadandawe:cobbled_moonstone"
+  },
+  "result": {
+    "count": 1,
+    "id": "dreadandawe:cobbled_moonstone_stairs"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "dreadandawe:block/luna_salt_cluster",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "dreadandawe:block/luna_salt_cluster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "dreadandawe:block/luna_salt_cluster",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "dreadandawe:block/luna_salt_cluster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "dreadandawe:block/luna_salt_cluster"
+    },
+    "facing=west": {
+      "model": "dreadandawe:block/luna_salt_cluster",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

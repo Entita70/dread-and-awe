@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "dreadandawe:block/umbra_coral",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "dreadandawe:block/umbra_coral",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "dreadandawe:block/umbra_coral",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "dreadandawe:block/umbra_coral",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "dreadandawe:block/umbra_coral"
+    },
+    "facing=west": {
+      "model": "dreadandawe:block/umbra_coral",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

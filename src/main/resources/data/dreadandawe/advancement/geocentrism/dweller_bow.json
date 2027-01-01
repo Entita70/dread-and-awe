@@ -1,0 +1,41 @@
+{
+  "parent": "dreadandawe:geocentrism/dweller",
+  "criteria": {
+    "shot_stake": {
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "type": "dreadandawe:steak"
+            },
+            "tags": [
+              {
+                "expected": true,
+                "id": "minecraft:is_projectile"
+              }
+            ]
+          }
+        }
+      },
+      "trigger": "minecraft:player_hurt_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.geocentrism.dweller_bow.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "dreadandawe:dweller_bow"
+    },
+    "title": {
+      "translate": "advancements.geocentrism.dweller_bow.title"
+    }
+  },
+  "requirements": [
+    [
+      "shot_stake"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

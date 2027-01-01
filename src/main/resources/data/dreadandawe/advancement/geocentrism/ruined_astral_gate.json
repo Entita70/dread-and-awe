@@ -1,0 +1,41 @@
+{
+  "parent": "dreadandawe:geocentrism/root",
+  "criteria": {
+    "ruined": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "dreadandawe:ruined_astral_gate"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "show_toast": true,
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.geocentrism.ruined_astral_gate.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:cracked_stone_bricks"
+    },
+    "title": {
+      "translate": "advancements.geocentrism.ruined_astral_gate.title"
+    }
+  },
+  "requirements": [
+    [
+      "ruined"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

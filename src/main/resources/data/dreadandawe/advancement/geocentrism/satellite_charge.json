@@ -1,0 +1,37 @@
+{
+  "parent": "dreadandawe:geocentrism/curiosium_gate",
+  "display": {
+    "icon": {
+      "id": "dreadandawe:satellite_charge"
+    },
+    "title": {
+      "translate": "advancements.geocentrism.satellite_charge.title"
+    },
+    "description": {
+      "translate": "advancements.geocentrism.satellite_charge.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "satellite_charge": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dreadandawe:satellite_charge"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "satellite_charge"
+    ]
+  ],
+  "rewards": {
+    "experience": 20
+  },
+  "sends_telemetry_event": true
+}

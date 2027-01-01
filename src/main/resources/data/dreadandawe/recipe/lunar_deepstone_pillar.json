@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "dreadandawe:lunar_deepstone_bricks"
+    }
+  },
+  "pattern": [
+    "X",
+    "X"
+
+  ],
+  "result": {
+    "count": 2,
+    "id": "dreadandawe:lunar_deepstone_pillar"
+  }
+}

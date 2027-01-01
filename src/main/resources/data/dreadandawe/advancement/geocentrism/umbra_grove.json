@@ -1,0 +1,41 @@
+{
+  "parent": "dreadandawe:geocentrism/luna",
+  "display": {
+    "icon": {
+      "id": "dreadandawe:umbra_coral"
+    },
+    "title": {
+      "translate": "advancements.geocentrism.umbra_grove.title"
+    },
+    "description": {
+      "translate": "advancements.geocentrism.umbra_grove.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "umbra": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "dreadandawe:umbral_grove"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "requirements": [
+      [
+        "umbra"
+      ]
+    ],
+    "rewards": {},
+    "sends_telemetry_event": true
+  }
+}

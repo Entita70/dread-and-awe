@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "dreadandawe:block/lunar_deepstone_curiosium_ore"
+  }
+}

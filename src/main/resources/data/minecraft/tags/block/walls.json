@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "dreadandawe:moonstone_wall",
+    "dreadandawe:cobbled_moonstone_wall",
+    "dreadandawe:mudrock_wall",
+    "dreadandawe:moonstone_tiles_wall",
+    "dreadandawe:lunar_deepstone_bricks_wall"
+  ]
+}

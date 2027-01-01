@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreadandawe:moonstone"
+  },
+  "result": {
+    "count": 1,
+    "id": "dreadandawe:moonstone_tiles_stairs"
+  }
+}

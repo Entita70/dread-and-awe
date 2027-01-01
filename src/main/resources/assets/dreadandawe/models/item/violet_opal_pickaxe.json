@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "dreadandawe:item/violet_opal_pickaxe"
+  }
+}

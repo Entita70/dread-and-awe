@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "dreadandawe:moonstone_slab",
+    "dreadandawe:cobbled_moonstone_slab",
+    "dreadandawe:mudrock_slab",
+    "dreadandawe:moonstone_tiles_slab",
+    "dreadandawe:lunar_deepstone_slab",
+    "dreadandawe:lunar_deepstone_bricks_slab"
+  ]
+}

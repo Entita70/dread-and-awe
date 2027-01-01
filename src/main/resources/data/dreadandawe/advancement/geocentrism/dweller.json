@@ -1,0 +1,38 @@
+{
+  "parent": "dreadandawe:geocentrism/root",
+  "display": {
+    "show_toast": true,
+    "announce_to_chat": true,
+    "icon": {
+      "id": "dreadandawe:dweller_root"
+    },
+    "title": {
+      "translate": "advancements.geocentrism.dweller.title"
+    },
+    "description": {
+      "translate": "advancements.geocentrism.dweller.description"
+    }
+  },
+  "criteria": {
+    "dweller": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "dreadandawe:dweller"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dweller"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

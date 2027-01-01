@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "#dreadandawe:umbra_stems",
+    "dreadandawe:umbra_planks",
+    "dreadandawe:umbra_slab",
+    "dreadandawe:umbra_stairs",
+    "dreadandawe:umbra_fence",
+    "dreadandawe:umbra_fence_gate",
+    "dreadandawe:umbra_button",
+    "dreadandawe:umbra_pressure_plate",
+    "dreadandawe:umbra_trapdoor",
+    "dreadandawe:umbra_door"
+  ]
+}

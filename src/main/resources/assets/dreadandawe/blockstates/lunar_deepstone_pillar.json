@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "dreadandawe:block/lunar_deepstone_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "dreadandawe:block/lunar_deepstone_pillar"
+    },
+    "axis=z": {
+      "model": "dreadandawe:block/lunar_deepstone_pillar",
+      "x": 90
+    }
+  }
+}

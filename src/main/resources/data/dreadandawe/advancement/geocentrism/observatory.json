@@ -1,0 +1,41 @@
+{
+  "parent": "dreadandawe:geocentrism/root",
+  "criteria": {
+    "observatory": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "dreadandawe:observatory"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "show_toast": true,
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.geocentrism.observatory.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:glass"
+    },
+    "title": {
+      "translate": "advancements.geocentrism.observatory.title"
+    }
+  },
+  "requirements": [
+    [
+      "observatory"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

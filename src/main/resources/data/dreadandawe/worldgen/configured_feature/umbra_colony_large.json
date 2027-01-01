@@ -1,0 +1,10 @@
+{
+  "type": "dreadandawe:umbra_colony",
+  "config": {
+    "height": 10,
+    "randheight": 5,
+    "branches": 7,
+    "max_branch_length": 10,
+    "max_corals": 18
+  }
+}

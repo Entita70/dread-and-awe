@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dreadandawe:block/umbra_slab"
+    },
+    "type=double": {
+      "model": "dreadandawe:block/umbra_planks"
+    },
+    "type=top": {
+      "model": "dreadandawe:block/umbra_slab_top"
+    }
+  }
+}

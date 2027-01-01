@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "dreadandawe:block/lunar_portal_ns"
+    },
+    "axis=z": {
+      "model": "dreadandawe:block/lunar_portal_ew"
+    }
+  }
+}

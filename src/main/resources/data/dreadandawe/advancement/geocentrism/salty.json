@@ -1,0 +1,34 @@
+{
+  "parent": "dreadandawe:geocentrism/luna",
+  "display": {
+    "icon": {
+      "id": "dreadandawe:luna_salt"
+    },
+    "title": {
+      "translate": "advancements.geocentrism.salty.title"
+    },
+    "description": {
+      "translate": "advancements.geocentrism.salty.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "salty": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dreadandawe:luna_salt"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "salty"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

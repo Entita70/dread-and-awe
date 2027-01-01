@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "dreadandawe:block/farebulb",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "dreadandawe:block/farebulb",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "dreadandawe:block/farebulb",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "dreadandawe:block/farebulb",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "dreadandawe:block/farebulb"
+    },
+    "facing=west": {
+      "model": "dreadandawe:block/farebulb",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

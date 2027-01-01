@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "dreadandawe:block/umbra_planks",
+    "side": "dreadandawe:block/umbra_planks",
+    "top": "dreadandawe:block/umbra_planks"
+  }
+}

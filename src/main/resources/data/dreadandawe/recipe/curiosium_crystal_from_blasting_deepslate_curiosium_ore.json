@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "dreadandawe:deepslate_curiosium_ore"
+  },
+  "result": {
+    "id": "dreadandawe:curiosium_crystal"
+  }
+}

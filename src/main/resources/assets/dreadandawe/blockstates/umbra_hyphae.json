@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "dreadandawe:block/umbra_hyphae",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "dreadandawe:block/umbra_hyphae"
+    },
+    "axis=z": {
+      "model": "dreadandawe:block/umbra_hyphae",
+      "x": 90
+    }
+  }
+}

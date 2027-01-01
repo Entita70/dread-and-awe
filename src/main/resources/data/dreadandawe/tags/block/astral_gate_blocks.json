@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:stone_bricks",
+    "minecraft:chiseled_stone_bricks",
+    "minecraft:deepslate_bricks",
+    "minecraft:chiseled_deepslate",
+    "minecraft:tuff_bricks",
+    "minecraft:chiseled_tuff",
+    "minecraft:chiseled_tuff_bricks",
+    "dreadandawe:lunar_deepstone_bricks",
+    "dreadandawe:lunar_deepstone_pillar"
+
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "dreadandawe:violet_opal"
+    },
+    "I": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "XXX",
+    " I ",
+    " I "
+  ],
+  "result": {
+    "id": "dreadandawe:violet_opal_pickaxe"
+  }
+}

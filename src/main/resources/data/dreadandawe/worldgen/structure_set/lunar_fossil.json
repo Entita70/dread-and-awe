@@ -1,0 +1,15 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 832532134,
+    "separation": 1,
+    "spacing": 8
+  },
+  "structures": [
+    {
+      "structure": "dreadandawe:lunar_fossil",
+      "weight": 1
+    }
+  ]
+
+}

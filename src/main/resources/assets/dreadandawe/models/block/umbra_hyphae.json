@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "dreadandawe:block/umbra_stem",
+    "side": "dreadandawe:block/umbra_stem"
+  }
+}

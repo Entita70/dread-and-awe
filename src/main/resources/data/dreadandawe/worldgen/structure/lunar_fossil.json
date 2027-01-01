@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:jigsaw",
+
+  "start_pool": "dreadandawe:lunar_fossil",
+  "size": 1,
+
+  "max_distance_from_center": 8,
+
+  "biomes": "#dreadandawe:has_structure/lunar_fossils",
+  "step": "surface_structures",
+
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": -2
+    },
+    "max_inclusive": {
+      "absolute": 0
+    }
+  },
+
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "use_expansion_hack": false,
+  "liquid_settings": "apply_waterlogging",
+
+
+  "spawn_overrides": {},
+  "pool_aliases": []
+}

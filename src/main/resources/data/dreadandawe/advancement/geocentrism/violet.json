@@ -1,0 +1,34 @@
+{
+  "parent": "dreadandawe:geocentrism/luna",
+  "display": {
+    "icon": {
+      "id": "dreadandawe:violet_opal"
+    },
+    "title": {
+      "translate": "advancements.geocentrism.violet.title"
+    },
+    "description": {
+      "translate": "advancements.geocentrism.violet.description"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "violet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dreadandawe:violet_opal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "violet"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

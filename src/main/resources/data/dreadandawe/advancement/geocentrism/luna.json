@@ -1,0 +1,34 @@
+{
+  "parent": "dreadandawe:geocentrism/satellite_charge",
+  "display": {
+    "icon": {
+      "id": "dreadandawe:moonstone"
+    },
+    "title": {
+      "translate": "advancements.geocentrism.luna.title"
+    },
+    "description": {
+      "translate": "advancements.geocentrism.luna.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "luna": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "dreadandawe:luna"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "luna"
+    ]
+  ],
+  "rewards": {
+    "experience": 30
+  },
+  "sends_telemetry_event": true
+}

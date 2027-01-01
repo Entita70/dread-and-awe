@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreadandawe:lunar_deepstone_bricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "dreadandawe:lunar_deepstone_bricks_wall"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "dreadandawe:block/moonstone",
+    "side": "dreadandawe:block/moonstone",
+    "top": "dreadandawe:block/moonstone"
+  }
+}

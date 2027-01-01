@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dreadandawe:block/luna_salt_cluster"
+  }
+}

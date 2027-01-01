@@ -1,0 +1,38 @@
+{
+  "world": "dreadandawe:luna",
+  "id": "dreadandawe:lunar_sky",
+
+  "weather": false,
+
+  "sun": {
+    "texture": "dreadandawe:textures/environment/terra.png",
+    "size": 120.0,
+    "height": 160
+  },
+
+  "moon": {
+    "size": 10.0,
+    "height": 100,
+    "texture": "dreadandawe:textures/environment/empty.png",
+    "moon_phase": false,
+    "show": false
+  },
+
+  "stars": {
+    "color": [
+      228,
+      255,
+      255
+    ],
+    "scale": 0.06,
+    "vanilla": false,
+    "moving_stars": true,
+    "count": 20000,
+    "all_days_visible": true
+  },
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192
+  },
+  "sky_objects": []
+}

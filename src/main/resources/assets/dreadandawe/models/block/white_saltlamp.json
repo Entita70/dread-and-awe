@@ -1,0 +1,9 @@
+{
+  "parent": "dreadandawe:block/saltlamp_template",
+  "textures": {
+    "side": "dreadandawe:block/white_saltlamp_side",
+    "top": "dreadandawe:block/white_saltlamp_top",
+    "particle": "dreadandawe:block/raw_luna_salt"
+
+  }
+}

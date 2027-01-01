@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "dreadandawe:block/umbra_pressure_plate"
+    },
+    "powered=true": {
+      "model": "dreadandawe:block/umbra_pressure_plate_down"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dreadandawe:block/lunar_deepstone_slab"
+    },
+    "type=double": {
+      "model": "dreadandawe:block/lunar_deepstone"
+    },
+    "type=top": {
+      "model": "dreadandawe:block/lunar_deepstone_slab_top"
+    }
+  }
+}

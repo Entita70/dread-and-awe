@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "dreadandawe:moonstone_stairs",
+    "dreadandawe:cobbled_moonstone_stairs",
+    "dreadandawe:mudrock_stairs",
+    "dreadandawe:moonstone_tiles_stairs",
+    "dreadandawe:lunar_deepstone_stairs",
+    "dreadandawe:lunar_deepstone_bricks_stairs"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "type": "dreadandawe:luna",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "dreadandawe:luna",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "dreadandawe:lunar_wastes",
+          "parameters": {
+            "temperature": 0,
+            "humidity": -0.3,
+            "continentalness": -0.1,
+            "erosion": [
+              -1.0,
+              -0.1
+            ],
+            "weirdness": 0,
+            "depth": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "dreadandawe:umbral_grove",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.3,
+            "continentalness": 0.3,
+            "erosion": [
+              -0.3,
+              0.1
+            ],
+            "weirdness": 0,
+            "depth": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "dreadandawe:skyreach",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": 0.4,
+            "erosion": [
+              0.2,
+              1.0
+            ],
+            "weirdness": 0.1,
+            "depth": 0,
+            "offset": 0
+          }
+        }
+      ]
+    }
+  }
+}

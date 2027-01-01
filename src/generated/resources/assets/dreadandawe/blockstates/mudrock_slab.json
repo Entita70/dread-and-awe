@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dreadandawe:block/mudrock_slab"
+    },
+    "type=double": {
+      "model": "dreadandawe:block/mudrock"
+    },
+    "type=top": {
+      "model": "dreadandawe:block/mudrock_slab_top"
+    }
+  }
+}

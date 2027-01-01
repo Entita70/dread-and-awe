@@ -1,0 +1,47 @@
+{
+  "parent": "dreadandawe:geocentrism/violet",
+  "display": {
+    "icon": {
+      "id": "dreadandawe:violet_opal_chestplate"
+    },
+    "title": {
+      "translate": "advancements.geocentrism.violet_armor.title"
+    },
+    "description": {
+      "translate": "advancements.geocentrism.violet_armor.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "violet_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dreadandawe:violet_opal_helmet"
+          },
+          {
+            "items": "dreadandawe:violet_opal_chestplate"
+          },
+          {
+            "items": "dreadandawe:violet_opal_leggings"
+          },
+          {
+            "items": "dreadandawe:violet_opal_boots"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "violet_armor"
+    ]
+  ],
+  "rewards": {
+    "experience": 40
+  },
+  "sends_telemetry_event": true
+}

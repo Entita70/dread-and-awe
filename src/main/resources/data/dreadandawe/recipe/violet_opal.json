@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dreadandawe:violet_opal_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "dreadandawe:violet_opal"
+  }
+}

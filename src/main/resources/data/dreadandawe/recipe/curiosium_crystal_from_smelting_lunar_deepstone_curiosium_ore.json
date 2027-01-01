@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.2,
+  "ingredient": {
+    "item": "dreadandawe:lunar_deepstone_curiosium_ore"
+  },
+  "result": {
+    "id": "dreadandawe:curiosium_crystal"
+  }
+}

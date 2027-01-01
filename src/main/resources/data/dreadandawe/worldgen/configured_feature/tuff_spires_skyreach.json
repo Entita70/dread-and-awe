@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": "dreadandawe:small_tuff_spire",
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.5,
+        "feature": {
+          "feature": "dreadandawe:medium_tuff_spire",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.25,
+        "feature": {
+          "feature": "dreadandawe:tall_tuff_spire",
+          "placement": []
+        }
+      }
+    ]
+  }
+}

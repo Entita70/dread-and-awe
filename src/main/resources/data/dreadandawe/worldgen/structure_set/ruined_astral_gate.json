@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 632732114,
+    "separation": 12,
+    "spacing": 40
+  },
+  "structures": [
+    {
+      "structure": "dreadandawe:ruined_astral_gate",
+      "weight": 1
+    }
+  ]
+}

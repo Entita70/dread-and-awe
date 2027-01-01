@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "dreadandawe:dweller_root"
+    },
+    "O": {
+      "item": "dreadandawe:curiosium_crystal"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "OXS",
+    "X S",
+    "OXS"
+  ],
+  "result": {
+    "id": "dreadandawe:dweller_bow"
+  }
+}

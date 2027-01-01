@@ -1,0 +1,15 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 832532134,
+    "separation": 12,
+    "spacing": 64
+  },
+  "structures": [
+    {
+      "structure": "dreadandawe:observatory",
+      "weight": 1
+    }
+  ]
+
+}

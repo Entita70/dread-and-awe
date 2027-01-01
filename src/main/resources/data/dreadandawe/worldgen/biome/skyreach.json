@@ -1,0 +1,76 @@
+{
+  "carvers": {
+    "air": [
+      "minecraft:cave_extra_underground"
+    ]
+  },
+  "downfall": 0.0,
+  "effects": {
+    "fog_color": 3288380,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 12000
+    },
+    "sky_color": 985372,
+    "water_color": 12834271,
+    "water_fog_color": 9415610
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "dreadandawe:tuff_spires_skyreach",
+      "dreadandawe:luna_salt_pile_skyreach"
+    ],
+    [],
+    [
+      "dreadandawe:top_moonstone_coal_ore",
+      "dreadandawe:top_moonstone_iron_ore",
+      "dreadandawe:top_moonstone_gold_ore",
+      "dreadandawe:top_moonstone_curiosium_ore",
+      "dreadandawe:top_moonstone_violet_opal_ore",
+      "dreadandawe:buried_moonstone_coal_ore",
+      "dreadandawe:buried_moonstone_iron_ore",
+      "dreadandawe:buried_moonstone_gold_ore",
+      "dreadandawe:buried_moonstone_curiosium_ore",
+      "dreadandawe:buried_moonstone_violet_opal_ore",
+      "dreadandawe:ore_smooth_basalt_skyreach"
+    ],
+    [],
+    [],
+    [],
+    [
+      "minecraft:freeze_top_layer"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "dreadandawe:licker",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "dreadandawe:scuttler",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 5
+      }
+    ],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 1.2
+}

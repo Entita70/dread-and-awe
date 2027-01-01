@@ -1,0 +1,46 @@
+{
+  "criteria": {
+    "curiosium_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dreadandawe:curiosium_crystal"
+          }
+        ]
+      }
+    },
+    "curiosium_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dreadandawe:curiosium_shard"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "dreadandawe:textures/block/mudrock.png",
+    "description": {
+      "translate": "advancements.geocentrism.root.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "dreadandawe:curiosium_crystal"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.geocentrism.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "curiosium_shard",
+      "curiosium_crystal"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

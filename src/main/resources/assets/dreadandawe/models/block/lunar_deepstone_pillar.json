@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "dreadandawe:block/lunar_deepstone_pillar_top",
+    "side": "dreadandawe:block/lunar_deepstone_pillar"
+  }
+}

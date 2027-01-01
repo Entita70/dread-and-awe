@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": "dreadandawe:umbra_colony_small",
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.3,
+        "feature": {
+          "feature": "dreadandawe:umbra_colony_large",
+          "placement": []
+        }
+      }
+    ]
+  }
+}

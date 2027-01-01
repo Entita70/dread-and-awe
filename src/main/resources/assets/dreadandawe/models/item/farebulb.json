@@ -1,0 +1,12 @@
+{
+  "parent": "dreadandawe:block/farebulb_template",
+  "textures": {
+    "side": "dreadandawe:block/farebulb_side",
+    "top": "dreadandawe:block/farebulb_top",
+    "bud_side": "dreadandawe:block/farebulb_bud_side",
+    "bud_top": "dreadandawe:block/farebulb_bud_top",
+    "mold": "dreadandawe:block/empty",
+    "particle": "dreadandawe:block/faremold"
+
+  }
+}

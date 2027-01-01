@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "dreadandawe:curiosium_ore",
+    "dreadandawe:deepslate_curiosium_ore",
+    "dreadandawe:curiosium_block",
+    "dreadandawe:ferrium_block",
+    "dreadandawe:moonstone_iron_ore",
+    "dreadandawe:moonstone_curiosium_ore",
+    "dreadandawe:lunar_deepstone_iron_ore",
+    "dreadandawe:lunar_deepstone_curiosium_ore"
+  ]
+}

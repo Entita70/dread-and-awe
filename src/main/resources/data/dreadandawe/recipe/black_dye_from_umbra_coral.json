@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dreadandawe:umbra_coral"
+    }
+  ],
+  "result": {
+    "id": "minecraft:black_dye"
+  }
+}

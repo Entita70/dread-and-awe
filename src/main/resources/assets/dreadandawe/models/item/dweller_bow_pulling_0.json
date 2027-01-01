@@ -1,0 +1,6 @@
+{
+  "parent": "dreadandawe:item/dweller_bow",
+  "textures": {
+    "layer0": "dreadandawe:item/dweller_bow_0"
+  }
+}

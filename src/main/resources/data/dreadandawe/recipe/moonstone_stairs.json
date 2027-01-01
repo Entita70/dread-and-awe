@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "dreadandawe:moonstone"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+
+  ],
+  "result": {
+    "count": 4,
+    "id": "dreadandawe:moonstone_stairs"
+  }
+}
